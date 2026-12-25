@@ -33,4 +33,4 @@ The same program finds the 37 flips for n = 24 and the 40 flips for n = 26 publi
 - G. Jäger, N. Oijid, *Exact number of flips required to sort a burnt stack of pancakes*, 2026. https://arxiv.org/abs/2601.09447
 - OEIS A078942. https://oeis.org/A078942
 
-Author: whiteshade15
+Author: Cyrus White (whiteshade15)
